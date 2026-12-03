@@ -70,7 +70,7 @@ export default function FaqSection() {
         {/* WhatsApp Help Footer */}
         <div className="mt-12 text-center">
           <a
-            href="https://wa.me/919876543210?text=Hi%20Swadscan!%20I%20have%20a%20question%20about%20your%20digital%20menu."
+            href="https://wa.me/918757401890?text=Hi%20Swadscan!%20I%20have%20a%20question%20about%20your%20digital%20menu."
             target="_blank"
             rel="noreferrer"
             className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs shadow-md transition-all hover:scale-105"

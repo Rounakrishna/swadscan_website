@@ -33,7 +33,7 @@ export default function CtaBanner({ onOpenDemo }) {
           </button>
 
           <a
-            href="https://wa.me/919876543210?text=Hi%20Swadscan!%20I%20want%20to%20start%20my%2014-day%20free%20trial."
+            href="https://wa.me/918757401890?text=Hi%20Swadscan!%20I%20want%20to%20start%20my%2014-day%20free%20trial."
             target="_blank"
             rel="noreferrer"
             className="w-full sm:w-auto px-8 py-4 rounded-full bg-white/5 hover:bg-white/10 border border-white/15 text-zinc-200 hover:text-white font-semibold text-base transition-all"

@@ -75,7 +75,7 @@ export default function Footer({ onOpenDemo, onOpenScanModal }) {
             <ul className="space-y-2.5 text-xs text-zinc-400">
               <li><a href="#pricing" className="hover:text-white transition-colors">Pricing & Plans</a></li>
               <li><a href="#faq" className="hover:text-white transition-colors">Frequently Asked Questions</a></li>
-              <li><a href="https://wa.me/919876543210" target="_blank" rel="noreferrer" className="hover:text-white transition-colors">WhatsApp Support</a></li>
+              <li><a href="https://wa.me/918757401890" target="_blank" rel="noreferrer" className="hover:text-white transition-colors">WhatsApp Support</a></li>
               <li><a href="#" className="hover:text-white transition-colors">Privacy Policy</a></li>
               <li><a href="#" className="hover:text-white transition-colors">Terms of Service</a></li>
             </ul>

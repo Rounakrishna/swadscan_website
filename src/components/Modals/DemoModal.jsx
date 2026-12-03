@@ -62,7 +62,7 @@ export default function DemoModal({ isOpen, onClose }) {
             </p>
             <div className="pt-4 flex flex-col gap-2">
               <a
-                href={`https://wa.me/919876543210?text=Hi%20Swadscan!%20I%20just%20booked%20a%20demo%20for%20${encodeURIComponent(formData.restaurantName || 'my cafe')}.`}
+                href={`https://wa.me/918757401890?text=Hi%20Swadscan!%20I%20just%20booked%20a%20demo%20for%20${encodeURIComponent(formData.restaurantName || 'my cafe')}.`}
                 target="_blank"
                 rel="noreferrer"
                 className="w-full py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs flex items-center justify-center gap-2"
