@@ -76,7 +76,7 @@ export default function FaqSection() {
             className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs shadow-md transition-all hover:scale-105"
           >
             <MessageSquare className="w-4 h-4" />
-            <span>Chat with us on WhatsApp (+91 98765 43210)</span>
+            <span>Chat with us on WhatsApp (+91 87574 01890)</span>
           </a>
         </div>
 

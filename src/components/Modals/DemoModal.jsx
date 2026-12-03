@@ -58,7 +58,7 @@ export default function DemoModal({ isOpen, onClose }) {
               Demo Booked Successfully!
             </h3>
             <p className="text-xs sm:text-sm text-zinc-400 max-w-sm mx-auto leading-relaxed">
-              Our restaurant specialist will call you at <strong className="text-white">{formData.phone || '+91 98765 43210'}</strong> within 15 minutes to showcase your menu in 3D and dispatch your sample acrylic standee.
+              Our restaurant specialist will call you at <strong className="text-white">{formData.phone || '+91 87574 01890'}</strong> within 15 minutes to showcase your menu in 3D and dispatch your sample acrylic standee.
             </p>
             <div className="pt-4 flex flex-col gap-2">
               <a
@@ -152,7 +152,7 @@ export default function DemoModal({ isOpen, onClose }) {
                   <input
                     type="tel"
                     required
-                    placeholder="+91 98765 43210"
+                    placeholder="+91 87574 01890"
                     value={formData.phone}
                     onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                     className="w-full bg-[#181820] border border-white/10 rounded-xl pl-10 pr-4 py-2.5 text-xs text-white focus:outline-none focus:border-orange-500"
